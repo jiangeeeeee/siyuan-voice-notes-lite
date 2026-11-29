@@ -2,7 +2,7 @@
   "name": "siyuan-voice-notes-lite",
   "author": "Voice Notes contributors",
   "url": "https://github.com/jiangeeeeee/siyuan-voice-notes-lite",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "minAppVersion": "3.8.9",
   "backends": [
     "all"
@@ -19,8 +19,8 @@
     "zh-CN": "思源语音 Lite"
   },
   "description": {
-    "default": "Record microphone or meeting audio, import subtitles and link notes to the original recording.",
-    "zh-CN": "录下会议声音和麦克风，导入字幕、标记重点，从正文回到原话。"
+    "default": "Record or import audio, bring in subtitles, and replay a quote by speaker or time. Edit captions and cut a selected passage. No speech models to install.",
+    "zh-CN": "把课程录音和字幕放进思源，按人名或时间查找原话。可录音、打标签、校对字幕和删除选段，安装包不含识别模型。"
   },
   "readme": {
     "default": "README.md",

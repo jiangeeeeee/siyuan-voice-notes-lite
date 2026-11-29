@@ -1,22 +1,69 @@
-# ⚡ 思源语音 · Voice Notes（Lite 轻量版）
+# 🎙️ SiYuan Voice Notes Lite
 
-已有课程字幕或会议逐字稿时，可以直接把音频和字幕一起放进思源。Lite 安装包约 **11.4 MiB**，不含识别模型。打开笔记就能按句回听，也能只留原音，听到重点时再做标记。
+A lecturer demonstrated two ways to solve a problem. You want to hear the second explanation again. Import the recording and its matching SRT or VTT subtitles into SiYuan, search for a phrase, and click the result to listen from that point. With audio alone, mark the example as you listen and write your own caption.
 
-## 把 SRT / VTT 字幕放到录音时间轴上
+## Work with the audio and subtitles you already have
 
-点文档上方的声波图标，选择「导入音频」，一起选中录音和同名字幕。每句字幕都按起止时间排好，点一句就能听到那段原音。字幕里已有的人名（例如句首的 `[王老师]`）可以转成人物色带。没有人名时，也可以边听边补。
+Start recording or import a file from the document’s waveform menu. On supported devices, meeting capture can include both system audio and the microphone. Rounded bars show the incoming volume over the last few seconds.
 
-![导入一条录音和同名字幕，展开逐字稿按句回听](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@9ee74b340d2fc1d8f922ea37599c3b5c27223950/docs/demos/import.gif)
+Open a recording to see its waveform. Click a caption to replay it, assign speakers by hand, or click a name to rename that speaker. You can edit and export the transcript and back up the recording metadata. Lite installs without speech models.
 
-- **🎙️ 录下现场或线上会议。** 平时可用麦克风，开会时可在「会议录音」里选系统声音，或同时录下自己和对方。可选声源取决于系统和浏览器。在支持的桌面浏览器中，共享会议标签页时勾选共享音频即可录下对方的声音。
-- **在波形上精准打点。** 按住 Alt（Mac 用 Option）点击波形，就能在那个时刻添加时间标签。例如老师开始讲第二种解法时，标上“解法二”，复习时从这里听起。
-- **🔗 把原话引到正文。** 用 Pro 在波形上选定起止位置，复制这段原音的链接，贴到会议结论旁。点链接就能回听当时的讨论。
+## Find, cut and cite a passage
 
-## Lite、Full 与 Pro 怎么选
+- **Find a quote.** Type two characters to preview matches in captions and annotations. The time and speaker appear beside each match. Click to seek and highlight the caption. Narrow the search to one speaker or enter a start and end time in hours, minutes and seconds.
+- **Cut a passage.** Ctrl-drag (⌘-drag on macOS) on the waveform or select a timed caption, then delete the selected audio. The remaining audio is joined. Later captions, speaker turns and markers move with it. Press Ctrl+Z or ⌘Z in the player to restore the original audio and annotations. The deletion history lasts for the current plugin session.
+- **Cite the original audio.** With Pro, place the caret in your note, select an audio interval, and insert a block reference. The reference targets the saved recording block and carries the playback interval. It still works after reopening the note. If the editor has no caret, the reference goes directly below the recording.
 
-Lite 适合录音、回听和整理现成字幕。要让思源离线转写、只重转某一句，或按声音自动区分发言人，请选自带模型的 [Full 版](https://github.com/jiangeeeeee/siyuan-voice-notes)。启用 Pro 后，Lite 仍使用导入的字幕或手工录入的逐字稿。
+## Editions and permissions
 
-- **Free** 可录音、导入音频和字幕、按句回听、编辑逐字稿、手动区分发言人和改名，也可加时间标签、导出文字。
-- **Pro** 可将正文与录音中的时间段建立双链，用专业词库批量纠错，或裁剪多个音频片段并试听拼接效果。
+| Feature | Lite Free | Full Free |
+| --- | --- | --- |
+| Record, import audio and subtitles, edit captions, rename speakers, mark and export | Yes | Yes |
+| Two-character search previews, speaker or time filters, cut and undo | Yes | Yes |
+| Proofread during transcription, retry a selection, optional trilingual Paraformer | — | Yes |
+| ERes2Net speaker identification and voiceprint matching across recordings | — | Yes |
 
-适用于思源 3.8.9 及以上。[下载 Lite 安装包](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/releases/latest/download/package.zip) · [安装与版本切换](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/blob/main/INSTALL.md)
+Pro adds audio block references, synchronized notes, vocabulary-based batch corrections, and multi-range trimming with a splice preview to either edition. Enable one edition per workspace.
+
+Requires SiYuan 3.8.9 or later. [Download Lite 0.9.2](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/releases/download/v0.9.2/package.zip) · [Full](https://github.com/jiangeeeeee/siyuan-voice-notes) · [Installation and switching editions](INSTALL.md)
+
+## Demos
+
+These clips were recorded with earlier versions of the player.
+
+![Import audio with subtitles](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@9ee74b340d2fc1d8f922ea37599c3b5c27223950/docs/demos/import.gif)
+
+<details>
+<summary>More demonstrations</summary>
+
+![Zoom in on the timeline](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@933f00094bfd98d629a62d954350eb673010efbc/docs/demos/zoom.gif)
+
+![Capture meeting audio](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.9.0/docs/demos/meeting-lite.gif)
+
+![Open the recorder](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/record-lite.gif)
+
+[The same operation in an earlier release](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/import.gif)
+
+![Open the recording menu](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/menu-lite.gif)
+
+![Mark a moment](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/mark.gif)
+
+![Preview a cut](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/trim.gif)
+
+![Take notes in time with the recording](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/sync.gif)
+
+![Reference audio in a note](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/link.gif)
+
+![Edit a caption](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/edit-lite.gif)
+
+![Annotate a passage](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/annotate.gif)
+
+![Correct a speaker label](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/speaker.gif)
+
+![Review vocabulary replacements](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/vocab.gif)
+
+![Export the transcript](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/export-lite.gif)
+
+![Back up recording metadata](https://gcore.jsdelivr.net/gh/jiangeeeeee/siyuan-voice-notes-lite@v0.8.5/docs/demos/backup.gif)
+
+</details>
