@@ -4,7 +4,9 @@
 
 **v0.9.3** · 思源 3.8.9 或以上 · [下载 Lite 安装包](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/releases/download/v0.9.3/package.zip) · [安装与版本切换](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/blob/main/INSTALL.md) · [查看 Full](https://github.com/jiangeeeeee/siyuan-voice-notes)
 
-Lite 不带识别模型，可以导入字幕、手动标注发言人。希望电脑自动转写、区分发言人，可以选 Full。同一工作空间只启用一个版本。
+Lite 可同时录制麦克风和系统声音，支持导入字幕、手动标注发言人。点波形切换发言人，右键点姓名隐藏此人的字幕，选中一段就能复读。安装包不含识别模型。
+
+希望电脑自动转写、区分发言人，可以选 Full。同一工作空间只启用一个版本。
 
 ## 🌟 本版新增
 

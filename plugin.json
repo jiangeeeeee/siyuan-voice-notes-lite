@@ -19,8 +19,8 @@
     "zh-CN": "思源语音 Lite"
   },
   "description": {
-    "default": "Record or import audio, bring in subtitles, and replay a quote by speaker or time. Edit captions and cut a selected passage. No speech models to install.",
-    "zh-CN": "把课程录音和字幕放进思源，按人名或时间查找原话。可录音、打标签、校对字幕和删除选段，安装包不含识别模型。"
+    "default": "Record your microphone and system audio together. Import subtitles, label speakers on the waveform, hide their lines or loop a passage. Lite includes no speech models.",
+    "zh-CN": "Lite 可同时录制麦克风和系统声音，支持导入字幕、手动标注发言人。点波形切换发言人，右键点姓名隐藏此人的字幕，选中一段就能复读。安装包不含识别模型。"
   },
   "readme": {
     "default": "README.md",
