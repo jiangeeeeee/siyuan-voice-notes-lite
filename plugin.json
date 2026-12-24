@@ -2,7 +2,7 @@
   "name": "siyuan-voice-notes-lite",
   "author": "Voice Notes contributors",
   "url": "https://github.com/jiangeeeeee/siyuan-voice-notes-lite",
-  "version": "0.9.3",
+  "version": "0.9.5",
   "minAppVersion": "3.8.9",
   "backends": [
     "all"
@@ -19,8 +19,8 @@
     "zh-CN": "思源语音 Lite"
   },
   "description": {
-    "default": "Record your microphone and system audio together. Import subtitles, label speakers on the waveform, hide their lines or loop a passage. Lite includes no speech models.",
-    "zh-CN": "Lite 可同时录制麦克风和系统声音，支持导入字幕、手动标注发言人。点波形切换发言人，右键点姓名隐藏此人的字幕，选中一段就能复读。安装包不含识别模型。"
+    "default": "Pause and resume while typing with a shortcut. Change speed or skip five seconds from the floating player. Browse imports by category. Lite includes no speech models.",
+    "zh-CN": "写笔记跟不上录音时，按快捷键停一停。右下角的小窗能调倍速、前后跳 5 秒。以前导入的录音也能按分类查找，点一下就回到原笔记。"
   },
   "readme": {
     "default": "README.md",
