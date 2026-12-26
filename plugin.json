@@ -2,7 +2,7 @@
   "name": "siyuan-voice-notes-lite",
   "author": "Voice Notes contributors",
   "url": "https://github.com/jiangeeeeee/siyuan-voice-notes-lite",
-  "version": "0.9.5",
+  "version": "0.9.6",
   "minAppVersion": "3.8.9",
   "backends": [
     "all"
@@ -16,15 +16,18 @@
   ],
   "displayName": {
     "default": "SiYuan Voice Notes Lite",
+    "zh_CN": "思源语音 Lite",
     "zh-CN": "思源语音 Lite"
   },
   "description": {
-    "default": "Pause and resume while typing with a shortcut. Change speed or skip five seconds from the floating player. Browse imports by category. Lite includes no speech models.",
-    "zh-CN": "写笔记跟不上录音时，按快捷键停一停。右下角的小窗能调倍速、前后跳 5 秒。以前导入的录音也能按分类查找，点一下就回到原笔记。"
+    "default": "Record audio, import subtitles and proofread as you listen. Save terms and review each correction. Lite does not bundle speech models.",
+    "zh-CN": "点顶栏的声波图标录音或导入音频，配上字幕就能边听边校对。Lite 带专业词库，不含离线语音模型。",
+    "zh_CN": "点顶栏的声波图标录音或导入音频，配上字幕就能边听边校对。Lite 带专业词库，不含离线语音模型。"
   },
   "readme": {
     "default": "README.md",
-    "zh-CN": "README_zh_CN.md"
+    "zh-CN": "README_zh_CN.md",
+    "zh_CN": "README_zh_CN.md"
   },
   "keywords": [
     "audio",
