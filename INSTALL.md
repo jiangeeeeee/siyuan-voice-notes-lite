@@ -8,7 +8,7 @@
 
 ## 手动安装
 
-1. 下载 [Lite 0.9.6 的 package.zip](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/releases/download/v0.9.6/package.zip)。
+1. 下载 [Lite 0.9.7 的 package.zip](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/releases/download/v0.9.7/package.zip)。
 2. 结束当前录音并退出思源，将包内容解压到工作空间 `data/plugins/siyuan-voice-notes-lite`，让 `plugin.json` 直接位于此目录。
 3. 启动思源并启用插件。不要删除 `data/assets`、正文文档或 `data/storage/petal` 中的数据。
 

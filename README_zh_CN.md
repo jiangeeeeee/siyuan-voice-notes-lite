@@ -2,7 +2,7 @@
 
 | 功能和用法 | 操作动图（点开看大图） |
 | :--- | :---: |
-| **录音和导入**<br>点顶栏的声波图标录音或导入音频，配上字幕就能边听边校对。Lite 带专业词库，不含离线语音模型。录到一半可以暂停，接着录还是同一条。 | [![在笔记里开始录音、暂停并保存](docs/demos/record-lite.gif)](docs/demos/record-lite.gif) |
+| **录音和导入**<br>点顶栏的声波图标录音或导入音频，配上字幕就能边听边校对。Lite 带专业词库，不含离线语音模型。录到一半可以暂停，接着录还是同一条。本次修复了部分 iPhone 录音时提示「录音片段写入失败」后停录的问题。 | [![在笔记里开始录音、暂停并保存](docs/demos/record-lite.gif)](docs/demos/record-lite.gif) |
 | **音频配字幕**<br>把同名的音频和 SRT、VTT 字幕一起选中，插件会自动配对。导入时就能选分类。没有字幕也能先听，点「手动添加转写」补上需要的几句。 | [![选好音频，在导入时指定分类](docs/demos/import-folder-lite.gif)](docs/demos/import-folder-lite.gif) |
 | **专业词库**<br>打开「逐字稿与校对 → 管理全局词库」。比如「采样定理」是词汇，「采样定位 → 采样定理」是一条规则。搜对的、错的写法，都能找到这条规则。 | [![添加一条采样定理的纠错规则，再按关键词查找](docs/demos/lex-terms-lite.gif)](docs/demos/lex-terms-lite.gif) |
 | **快速校对**<br>点「批注与编辑」，选中错词，再点「校对与词库」。把“混蝶”改成“混叠”，可以点「只改这一处」。想连着改几句，就点「预览整条录音」，勾选要改的语段。 | [![从词库选择混叠，逐句核对后勾选替换范围](docs/demos/lex-proof-lite.gif)](docs/demos/lex-proof-lite.gif) |
@@ -22,6 +22,13 @@
 | **录音备份**<br>在「录音库与备份」检查原音和引用，再做完整备份。恢复后会生成新的语音块。备份里也有隐藏的转写，ZIP 没有加密，请妥善保管。 | [![在录音库中备份录音和笔记](docs/demos/backup.gif)](docs/demos/backup.gif) |
 
 ## 更新日志
+
+### 0.9.7 · 2027 年 1 月 2 日
+
+- 修复部分 iPhone 录音刚开始就提示「录音片段写入失败」、随后停录的问题。现在会先读出每段音频的内容，再按顺序写入本机草稿。
+- 写入临时中断时，插件会用原来的片段序号重试，避免回放时把同一句听两遍。旧版留下的录音草稿仍可读取。
+- 有些 M4A 录音能播放，分析音频时却读不出来。遇到这种情况，插件会在内存里重新整理音频片段，再交给解码器读取，保留原文件。
+- 如果设备空间不足，插件会提醒你先腾出空间。回到原设备，点「声波图标 → 偏好与恢复 → 恢复未保存录音」。缺少片段时，可以用「另存原音」保留已经写入的部分。
 
 ### 0.9.6 · 2026 年 12 月 26 日
 
@@ -50,7 +57,7 @@
 
 在思源 3.8.9 或更高版本里，打开「设置 → 集市 → 插件」，搜索「思源语音 Lite」。Lite 用来录音、回听和整理字幕。想让电脑直接把录音转成文字、区分说话的人，请选 [Full 完整版](https://github.com/jiangeeeeee/siyuan-voice-notes)。 同一个工作空间只启用其中一版，免得出现两个录音入口。
 
-[下载 0.9.6 安装包](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/releases/download/v0.9.6/package.zip)　·　[安装与版本切换](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/blob/v0.9.6/INSTALL.md)　·　[使用手册](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/blob/v0.9.6/docs/user/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)　·　[反馈问题](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/issues)
+[下载 0.9.7 安装包](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/releases/download/v0.9.7/package.zip)　·　[安装与版本切换](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/blob/v0.9.7/INSTALL.md)　·　[使用手册](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/blob/v0.9.7/docs/user/%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.md)　·　[反馈问题](https://github.com/jiangeeeeee/siyuan-voice-notes-lite/issues)
 
 ## 词库在哪里
 
